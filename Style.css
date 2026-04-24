@@ -1,0 +1,174 @@
+</> CSS
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0; /* light pink background */
+    margin: 0;
+}
+
+/* Header */
+
+header {
+    background-color: #ff99cc; /* pink header */
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Navigation */
+
+nav ul {
+    background-color: hsl(331, 100%, 86%); /* pink navigation bar */
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Main content */
+
+main {
+    padding: 20px;
+    background-color: #fff0f5; /* very light pink */
+    margin: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #ff99cc; /* pink footer */
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+/* Base / Mobile first */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+main, header, nav, section, footer {
+  width: 100%;
+}
+
+.container {
+  width: min(100% - 2rem, 1100px);
+  margin-inline: auto;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.nav-list a {
+  display: block;
+  text-decoration: none;
+  padding: 0.9rem 1rem;
+  background: #f4f4f4;
+  color: hsl(331, 100%, 86%);
+  border-radius: 0.5rem;
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+  background: hsl(331, 100%, 86%);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.card {
+  padding: 1rem;
+  background: hsl(331, 100%, 86%);
+  border: 1px solid #ff9efc;
+  border-radius: 0.75rem;
+}
+
+button,
+input,
+textarea {
+  width: 100%;
+  font: inherit;
+}
+
+input,
+textarea {
+  padding: 0.85rem;
+  border: 1px solid #ffdbfb;
+  border-radius: 0.5rem;
+}
+
+button {
+  padding: 0.9rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: hsl(331, 100%, 86%);
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover,
+button:focus {
+  background: hsl(331, 100%, 86%)
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .container {
+    width: min(100% - 3rem, 1100px);
+  }
+
+  .page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .nav-list {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .nav-list a {
+    padding: 0.75rem 1.25rem;
+  }
+
+  .page-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
